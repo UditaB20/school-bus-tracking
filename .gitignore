@@ -1,0 +1,10 @@
+node_modules/
+dist/
+target/
+.angular/
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json

@@ -1,0 +1,15 @@
+{
+  "name": "bus-tracker-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Smoke tests against a running server (8080) and client (4200). Needs an admin admin@school.test / admin123 (set ADMIN_EMAIL/ADMIN_PASSWORD on the server).",
+  "scripts": {
+    "api": "node api-smoke.mjs",
+    "ui": "node ui-smoke.mjs"
+  },
+  "dependencies": {
+    "@stomp/stompjs": "^7.5.0",
+    "playwright-core": "^1.57.0",
+    "ws": "^8.18.0"
+  }
+}
